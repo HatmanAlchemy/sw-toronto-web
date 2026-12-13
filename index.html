@@ -17,7 +17,7 @@
      first-visit GPU check picks a starting resolution), ue-native-build (an http or https link, a native build or a store
      page, offered on every card that says the game cannot run in this browser, on this GPU or on this device),
      ue-start-gate (auto|tap|focus|off: wasm-gate.js). -->
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>Wasm_Test</title><meta name="ue-project" content="Wasm_Test"><meta name="ue-game" content="Wasm_Test"><link rel="icon" href="data:,">
+<html><head><meta charset="utf-8"><script>(function(){var u=navigator.userAgent||'';var ios=/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);var safari=/Safari\//.test(u)&&!/(Chrome|Chromium|CriOS|Edg|OPR|Firefox|FxiOS)\//.test(u);if(!(ios||safari))return;try{window.stop();}catch(e){}document.documentElement.innerHTML='<head><meta name=viewport content="width=device-width,initial-scale=1"><title>Open in Chrome</title></head><body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#111;color:#eee;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box"><div><h2 style="margin:0 0 12px">Please open this in Google Chrome</h2><p style="margin:0;opacity:.8">This Unreal Engine web build is made for desktop Chrome (or Edge).<br>Safari and iPhone/iPad browsers are not supported.</p></div></body>';})();</script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>Wasm_Test</title><meta name="ue-project" content="Wasm_Test"><meta name="ue-game" content="Wasm_Test"><link rel="icon" href="data:,">
 <!-- The name under a home-screen icon on iOS. Installing the game (a progressive web app: Add to Home Screen, Install in
      Chrome and Edge, then it opens without the browser's bars) is opt-in: with bInstallable UAT stages manifest.webmanifest
      (name, display mode, orientation, colours, icons, filled from the Install settings) and the icons, and adds the manifest
@@ -91,7 +91,7 @@
 <!-- The lowest GPU limits the game's shaders need, below which the check stops with a message ("maxStorageBuffersPerShaderStage=12,
      maxSampledTexturesPerShaderStage=20"; empty: none). The engine's own (maxStorageBuffersPerShaderStage=9) apply whatever this says -->
 <meta name="ue-min-gpu-limits" content="">
-<meta name="ue-browser-advice" content="">
+<meta name="ue-browser-advice" content="This build is made for desktop Chrome: please open it in Google Chrome.">
 <meta name="ue-args-firefox" content="">
 <!-- The lowest Safari and iOS version let in, for a build that runs there (Memory64 lowered at link); 0: no version test -->
 <meta name="ue-min-apple-version" content="26">
