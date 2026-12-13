@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "sets": [
+    {"name": "bc", "features": ["texture-compression-bc"], "only": ["Wasm_Test/Content/Paks/Wasm_Test-Wasm.pak", "Wasm_Test/Content/Paks/Wasm_Test-Wasm.ucas", "Wasm_Test/Content/Paks/Wasm_Test-Wasm.utoc"]},
+    {"name": "astc", "features": ["texture-compression-astc"], "folder": "ASTC", "files": ["Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.pak", "Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.ucas", "Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.utoc"]}
+  ]
+}

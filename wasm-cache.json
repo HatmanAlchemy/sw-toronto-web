@@ -46,22 +46,46 @@
 ]
 },
 {
+"url": "Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.pak",
+"size": 14822061,
+"sha1": "9fb0a04c5525d0e1b1861f4adecc8de9467541f5",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.ucas",
+"size": 59011680,
+"sha1": "3ebabeef09165df41ae25d615904b1da8004649e",
+"br": 0,
+"set": "astc"
+},
+{
+"url": "Wasm_Test/Content/Paks/ASTC/Wasm_Test-Wasm_ASTC.utoc",
+"size": 147801,
+"sha1": "ff33a40c042033ae6942fcc0fbcebff886928ba8",
+"br": 0,
+"set": "astc"
+},
+{
 "url": "Wasm_Test/Content/Paks/Wasm_Test-Wasm.pak",
-"size": 14816723,
-"sha1": "c6852ee63792689462bbf4d735e8d1fa1a5daf06",
-"br": 0
+"size": 14822061,
+"sha1": "ce8a5f8057516a85a2420408de2c10d9081c4239",
+"br": 0,
+"set": "bc"
 },
 {
 "url": "Wasm_Test/Content/Paks/Wasm_Test-Wasm.ucas",
-"size": 70942800,
-"sha1": "ee806080f00b8ba3618781ee87056f1b49720c6e",
-"br": 0
+"size": 69934288,
+"sha1": "8a3a3d56c8c73e289862e4a8331d48df0f5aace1",
+"br": 0,
+"set": "bc"
 },
 {
 "url": "Wasm_Test/Content/Paks/Wasm_Test-Wasm.utoc",
-"size": 138798,
-"sha1": "e897d8151ab881c172902ce589e0b442172f52fd",
-"br": 0
+"size": 151317,
+"sha1": "0d63589782e9389d6a2e41881d6f2918b70eaee1",
+"br": 0,
+"set": "bc"
 },
 {
 "url": "Wasm_Test/Content/Paks/global.ucas",
@@ -84,8 +108,8 @@
 },
 {
 "url": "Wasm_Test/Content/ShaderArchive-Wasm_Test-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode",
-"size": 3835649,
-"sha1": "b9722d33f8501a3489c89be67987cf8de080faf1",
+"size": 4166477,
+"sha1": "16147d8ccb77733638a95852d5c9379a6a5bbb3e",
 "br": 0,
 "tier": "deferred"
 },
@@ -98,8 +122,8 @@
 },
 {
 "url": "Wasm_Test/Content/ShaderTypeInfo-Wasm_Test-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo",
-"size": 11320,
-"sha1": "6aba547725a3c7232cedb70eb431bc5473ee2f28",
+"size": 12264,
+"sha1": "a77677386fd2700b299f6b98d395d8a510001ddc",
 "br": 0,
 "tier": "deferred"
 }
